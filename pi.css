@@ -1,0 +1,150 @@
+ a:focus,
+button:focus{
+    outline: 2px solid #005fcc;
+    outline-offset:2px;
+}
+.button{
+    background-color:  #04AA6D;
+    border:none;
+    color:white;
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+}
+#rcorners1{
+    border-radius: 25px;
+    background: #73AD21;
+    padding: 20px;
+    width: 200px;
+    height: 150px;
+}
+#rcorners2{
+    border-radius: 25px;
+    border: 2px solid #73AD21;
+    padding: 20px; 
+    width: 200px;
+    height: 150px;
+}
+#rcorners3 {
+  border-radius: 25px;
+  background: url(paper.gif);
+  background-position: left top;
+  background-repeat: repeat;
+  padding: 20px; 
+  width: 200px;
+  height: 150px;  
+}
+#rcorners1 {
+  border-radius: 15px 50px 30px 5px;
+  background: #73AD21;
+  padding: 20px; 
+  width: 200px;
+  height: 150px; 
+}
+#rcorners2{
+  border-radius: 15px;
+  background: #73AD21;
+  padding: 20px; 
+  width: 200px;
+  height: 150px; 
+} 
+#example1 {
+  background-image: url(cmp.png), url(cmp.png);
+ background-position: right bottom, left top;
+ background-repeat: no-repeat, repeat;
+ padding:15px;
+ border:1px solid black;
+ background-size: 100px 80px;
+}
+body{
+  color:green;
+}
+div{
+  box-shadow: 0px 0px 15px currentColor;
+  border:5px solid currentColor;
+  padding: 15px;
+}
+#grad1{
+  height:200px;
+  background-color: red;
+  background-image: linear-gradient(red,yellow );
+}
+#grad2{
+  height: 150px;
+  width: 200px;
+  background-color: red; /* For browsers that do not support gradients */
+  background-image: radial-gradient(red, yellow, green);
+}
+#grad3{
+  height: 150px;
+  width: 200px;
+  background-color: red; /* For browsers that do not support gradients */
+  background-image: repeating-radial-gradient(red, yellow 10%, green 15%);
+
+}
+h3{
+  text-shadow: 1px 2px blue;
+}
+div{
+  width:300px;
+  height:100px;
+  padding: 15px;
+  background-color: coral;
+  box-shadow: 10px 10px lightblue;
+}
+div#myDiv {
+  transform: rotate(30deg);
+   
+}
+
+div{
+  width:100px;
+  height:100px;
+  background: red;
+  transition:width 2s ,height 4s;
+}
+div:hover {
+  width: 300px;
+  height: 300px;
+  transform: rotate(180deg);
+} */
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  animation-name: example;
+  animation-duration: 4s;
+}
+@keyframes example {
+  from {background-color: red;}
+  to {background-color: yellow;}
+}
+img:hover {
+  transform: scaleX(-1);
+  margin: auto;
+  display: block;
+  filter: blur(6px);
+  filter: brightness(50%);
+  filter: grayscale(60%);
+  clip-path: circle(50%);
+  clip-path: ellipse(50% 35%);
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  object-fit: cover;
+}
+.pagination{
+  display: inline-block;
+}
+.pagination a{
+  color: black;
+  float:left;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+.pagination a.active {
+  background-color: #4CAF50;
+  color: white;
+}
+.newspaper {
+  column-count: 3;
+}
